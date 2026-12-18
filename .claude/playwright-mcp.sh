@@ -5,4 +5,4 @@ if [ -z "$PLAYWRIGHT_MCP_EXECUTABLE_PATH" ] && [ -x /opt/pw-browsers/chromium ];
   export PLAYWRIGHT_MCP_EXECUTABLE_PATH=/opt/pw-browsers/chromium
   set -- --headless "$@"
 fi
-exec npx -y @playwright/mcp@0.0.86 --browser chromium "$@"
+exec npx -y @playwright/mcp@latest --browser chromium "$@"
